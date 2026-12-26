@@ -1,5 +1,5 @@
 ## Hi there my name is Ray👋
-Data Science and Analytics are my passion. My life experiences brought me the opportunity to grow and meet all sorts of people with a variety of backgrounds. It also taught me the importance of making informed decisions.
+My life experiences brought me the opportunity to grow and meet all sorts of people with a variety of backgrounds. It also taught me the importance of making informed decisions.
 
 ## Projects📋
 *See below for a list of projects I have completed* 
